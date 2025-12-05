@@ -8,20 +8,247 @@ body {
 @media (min-width: 992px) {
 } 
 
+/* the fonts i used */
+.roboto-<uniquifier> {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
 header {
 	background-color: white;
 	color:#329C50;
+	align-items:center;
 }
-
+/*to make the icon change on hover*/
+header a:hover {
+  transform: scale(1.08);
+  background-color: rgba(225, 236, 227, 1);
+}
+/*to keep the links to other page son thr right*/
 nav {
 	float: right;
 }
 
+.nav-items {
+	border-radius: 25%;
+	padding:10px;
+}
+
 section {
-	background-color:#329C50;
+	background-color:#329c50;
 	color: white;
 }
 
+/*designs in the footer*/
 footer {
-	background-color:#0A0505;
+	background-color:#2b2a2a;
+	font-size: 1.35rem;
+	color:#329c50;
+
 }
+/*my design of the button*/
+.btn-c {
+	font-size:1.2rem;
+	color: #ffffff;
+	background-color: #329c50;
+	justify-content: center;
+	border: 2px solid #080808;
+}
+/*to add small ineraction with the button when hovering over it */
+.btn-c:hover {
+  transform: scale(1.01);
+  background-color: #32a852; /* slightly lighter*/
+}
+
+/*a simple border effect*/
+.sdg-expo {
+	font-size: 1.85rem;
+	align-items: center;
+	border: 8px double #080808;
+	padding: 8%;
+	
+}
+
+.container-0 {
+	font-size: 1.7rem;
+	font-family: Roboto;
+}
+
+.ro-bo {
+	font-family:Roboto;
+}
+
+.san-serf {
+	font-family:sans-serif;
+}
+
+.container-2 {
+	align-items: flex start;
+	display: flex;
+	gap: 10px;
+	padding: 15px;
+}
+/* to keep box on left side of screen and designs*/
+.left-box-1 {
+	font-size: 1.3rem;
+	font-family:sans-serif;
+	float: left;
+	padding: 2%;
+	border: 2px solid #080808;
+	align-items: flex-start;
+	background-color: #e6e6e6;
+	
+}
+/* to keep box on right side of screen and designs*/
+.right-box-1 {
+	font-size: 1.3rem;
+	font-family:sans-serif;
+	float: right;
+	padding: 2.5%;
+	border: 2px solid #080808;
+	align-items: flex start;
+	background-color:#e6e6e6;
+}
+/*logo*/
+.sdg-img {
+	float:right;
+	width:200px;
+	height:200px;
+	margin-left: 1%;
+	margin-top:2%
+}
+/*to add oval container plus designs*/
+.container-3 {
+	font-size: 1.2rem;
+	font-family:san-serf;
+	padding: 6.7%;
+	border: 3px solid #080808;
+	margin: 5%;
+	border-bottom-left-radius: 75%;
+	border-top-left-radius: 75%;
+	border-bottom-right-radius: 75%;
+	border-top-right-radius: 75%;
+	background-color: #cf8225;
+}
+
+/*to surround the oval for design*/
+.con-box {
+	border: 3px solid #080808;
+	margin-left:3%;
+	margin-right:3%;
+	margin-top:1%;
+	background-color:#329C50;
+}
+
+.ftn {
+	color: #329c50;
+}
+
+.mt-5 {
+	padding: 5%;
+}
+
+.bin-container {
+	font-size: 1.35rem;
+	margin-right: 8%;
+	margin-left: 6.5%;
+	
+
+	
+}
+/* picture and designs around it */
+.bins-img {
+	align-items:center;
+	float:right;
+	height:240px;
+	width:240px;
+	padding:7px;
+	margin-right:10%;
+	margin-top:-2%;
+	border: 10px solid #329C50;
+	border-radius:15%;
+	
+}
+
+.food-container {
+	float: right;
+	font-family:san-serf;
+	font-size: 1.35rem;
+	margin-left:30%;
+	margin-right:1%;
+	padding: 2%;
+	
+	
+}
+/* picture and designs around it */
+.fd-wst-img {
+	float: left;
+	height: 260px;
+	width: 260px;
+	padding: 7px;
+	margin-left:-42%;
+	margin-right:8%;
+	margin-top:-6%;
+	border: 10px solid #cf8225;
+	border-radius:15%;
+}
+
+.ft-prt li {
+	font-size: 1.35rem;
+	font-family:sans-serif;
+	margin-left: 6.5%;
+	margin-bottom: 2%;
+}
+/* information about cO2 emissions*/
+.car-container {
+	font-size: 1.35rem;
+	font-family:sans-serif;
+	margin-left: 8%;
+	margin-right: 8%;
+	border: 10px solid #329C50;
+	border-radius: 25%;
+	padding:0.5%;
+	background-color: #fafbfc;
+}
+
+.wt-bor {
+	background-color:#e6e6e6;
+	border-radius: 24%;
+	padding:30px;
+}
+/* picture and designs around it */
+.cO2-img {
+	height: 32%;
+	width: 32%;
+	margin-left: 15%;
+	border: 10px solid #cf8225;
+	padding:7px;
+	border-radius:15%;
+}
+/* picture and designs around it */
+.cO2-car-pic {
+	height: 31%;
+	width: 31%;
+	float: right;
+	margin-right: 15%;
+	border: 10px solid #cf8225;
+	padding:7px;
+	border-radius:15%;
+}
+
+.glo-container {
+	font-family:sans-serif;
+	align-items:flex start;
+	font-size: 1.35rem;
+	margin-left: 8%;
+	margin-right: 8%;
+}
+
+.st-hd {
+	font-size: 3rem;
+}
+
+
+
+
